@@ -1,1 +1,1 @@
-Welcome to the habitrack wiki!
+Welcome to the HabiTrack wiki!
